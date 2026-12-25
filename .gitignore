@@ -1,0 +1,28 @@
+# Environment & secrets (NEVER commit Firebase keys or DB passwords)
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Node / Expo (frontend)
+node_modules/
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Java / Spring Boot (backend)
+backend/target/
+backend/build/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
